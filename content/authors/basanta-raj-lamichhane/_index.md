@@ -1,15 +1,12 @@
 ---
 title: Basanta  Raj Lamichhane
-role: Associate Professor
+role: "PhD Scholar and visting Faculty (Kathmandu University) "
 avatar_filename: avatar.png
-bio: " Mathematics education researcher"
+bio: ""
 interests:
-  - Social Justice Pedagogy in Mathematics
-  - Transformative Mathematics Education Practices
-  - Socio-cultural and Political Dimension of Mathematics Education
-  - De/postcolonial research approaches in Mathematics Education
-  - Community Practices of Mathematics Education
-  - Critical Mathematics Education
+  - Postcolonial mathematics teacher education
+  - mathematics pedagogy
+  - curriculum and assessment
 social: []
 organizations: []
 superuser: false
