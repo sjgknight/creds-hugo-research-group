@@ -1,13 +1,10 @@
 ---
 title: Indra Mckie
-role: Casual academic
+role: Postdoctoral Research Fellow
 avatar_filename: avatar.jpg
-bio: "Indra is an interdisciplinary researcher with project management
-  experience in real-world applications of emerging technologies and customer
-  relationship management and experience in conversational AI design,
-  qualitative research, and design thinking. "
+bio: ""
 interests:
-  - conversational AI
+  - Conversational AI
   - design thinking
   - qualitative research
 social: []
