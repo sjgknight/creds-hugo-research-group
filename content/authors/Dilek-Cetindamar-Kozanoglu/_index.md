@@ -1,10 +1,11 @@
 ---
 title: Dilek Cetindamar Kozanoglu
 role: Professor
-bio: Dilek is an Associate Professor in the UTS Faculty of Engineering and IT,
-  where she leads the Digital Transformation Management research cluster, which
-  focuses on the transformation of business and society through digital
-  technology and innovations.
+bio: ""
+interests:
+  - Digital transformations
+  - entrepreneurship
+  - technology and innovation management
 organizations:
   - name: UTS
     url: https://profiles.uts.edu.au/Dilek.CetindamarKozanoglu/grants
