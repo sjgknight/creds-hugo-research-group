@@ -4,13 +4,10 @@ role: Educator, Chef, Learning Designer
 avatar_filename: avatar.jpg
 bio: ""
 interests:
-  - (Gen)AI in Education
-  - Learning Analytics in Vocational Education and Training
-  - Learning (instructional) Design
-  - Workplace-based (educational) practices
-  - Future-focussed and innovative teaching and learning practices
-  - Inclusive and equitable education (UDL) practices
-  - Accessibility
+  - AI in Education
+  - Learning Analytics in VET
+  - Learning Design
+  - Inclusion
 social: []
 organizations: []
 superuser: false
