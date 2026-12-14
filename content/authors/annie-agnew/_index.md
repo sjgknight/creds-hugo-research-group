@@ -1,8 +1,13 @@
 ---
 title: Annie Agnew
-role: Professional Learning
+role: Senior Lecturer
 avatar_filename: avatar.jpg
-bio: Mobile learning, educational technology
+bio: ""
+interests:
+  - Mobile learning
+  - educational technology
+  - digital agency
+  - transdisciplinary learning
 social: []
 organizations:
   - name: UTS
