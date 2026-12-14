@@ -2,7 +2,10 @@
 title: Soli Le-Masurier
 role: Learning Designer and Casual Academic
 avatar_filename: avatar.jpg
-bio: Design and deliver technology enabled post-graduate learning
+bio: ""
+interests:
+  - Higher education
+  - digital learning design
 social: []
 organizations: []
 superuser: false
