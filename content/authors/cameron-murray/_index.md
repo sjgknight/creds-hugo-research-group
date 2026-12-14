@@ -2,12 +2,10 @@
 title: Cameron Murray
 role: Lecturer
 avatar_filename: avatar.jpg
-bio: Researcher and educator focused on educational design and professional
-  judgement in complex educational systems.
+bio: ""
 interests:
   - Educational design
-  - Professional judgement in complex educational systems
-  - Quality work in digital educational environments
+  - Professional judgement
   - Generative AI and academic practice
 social: []
 organizations: []
