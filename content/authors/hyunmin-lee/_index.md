@@ -1,12 +1,15 @@
 ---
 title: Hyunmin Lee
+role: PhD Student
 avatar_filename: avatar.jpg
-bio: Hyunmin researchers learning analytics, AI and pedagogical design
+bio: ""
 interests:
-  - learning analytics
-  - AI facilitators and learner motivation
-  - constructivist instructional design
-  - carnival pedagogy and global citizenship education
+  - Learning analytics
+  - AI
+  - learner motivation
+  - instructional design
+  - carnival pedagogy
+  - global citizenship education
 social:
   - display:
       header: false
