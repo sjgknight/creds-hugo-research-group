@@ -2,8 +2,9 @@
 title: Pauline Kohlhoff
 role: Lecturer
 avatar_filename: avatar.jpg
-bio: Pauline Kohlhoff is a lecturer and researcher in secondary mathematics
-  education, in the School of International Studies and Education.
+bio: ""
+interests:
+  - Mathematics education
 social: []
 organizations:
   - name: UTS
@@ -12,7 +13,7 @@ superuser: false
 user_groups:
   - Associate Member
 ---
-Pauline Kohlhoff is a lecturer and researcher in secondary mathematics education, in the School of International Studies and Education.
+Pauline Kohlhoff is a lecturer and researcher in secondary mathematics education, in the Institute for Education.
 
 She is also the Director of Professional Experience for Initial Teacher Education.
 
