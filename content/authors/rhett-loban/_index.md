@@ -1,8 +1,13 @@
 ---
 title: Rhett Loban
-role: Director Of Indigenous Education
+role: Director of Indigenous Education
 avatar_filename: avatar.jpg
-bio: Rhett Loban is Director Of Indigenous Education
+bio: ""
+interests:
+  - Immersive technology
+  - culture
+  - activity-centred learning and pedagogy
+  - game design
 social: []
 organizations: []
 superuser: false
