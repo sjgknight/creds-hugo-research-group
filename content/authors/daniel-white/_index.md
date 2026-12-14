@@ -1,8 +1,12 @@
 ---
 title: Daniel White
-role: Lecture in Psychology
+role: Lecturer
 avatar_filename: avatar.jpg
-bio: Lecturer in Psychology
+bio: ""
+interests:
+  - AI in education
+  - research and work
+  - human engagement with emerging technologies
 social: []
 organizations:
   - name: UTS
