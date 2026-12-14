@@ -2,7 +2,12 @@
 title: Antonette Shibani
 role: Senior Lecturer
 avatar_filename: avatar.jpg
-bio: Shibani is a Senior Lecturer at Transdisciplinary School (TD School) at UTS.
+bio: ""
+interests:
+  - Data science
+  - AI
+  - educational technology
+  - writing analytics
 social: []
 organizations:
   - name: UTS
