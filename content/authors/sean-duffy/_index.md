@@ -2,10 +2,9 @@
 title: Sean Duffy
 role: CEO and Co-founder @Stackle
 avatar_filename: avatar.jpg
-bio: An educational technologist focused on transforming digital learning
-  experiences through evidence-based approaches.
+bio: ""
 interests:
-  - evidence
+  - Evidence
   - engagement
   - learner experience
 social: []
