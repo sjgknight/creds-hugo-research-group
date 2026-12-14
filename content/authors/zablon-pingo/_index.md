@@ -1,15 +1,13 @@
 ---
 title: Zablon Pingo
-role: Academic Lead and Digital Learning Designer
+role: Senior learning designer (CDU)
 avatar_filename: avatar.png
-bio: Pingo is an Academic Lead and Digital Learning Designer at Learning
-  Futures- Charles Darwin University.
+bio: ""
 interests:
-  - Learning Design
-  - Professional Learning
-  - Technology-enhance Learning
-  - Privacy
-  - Artificial Intelligence
+  - Learning design
+  - technology-enhance learning
+  - privacy
+  - AI
 social: []
 organizations: []
 email: ""
