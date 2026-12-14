@@ -1,16 +1,15 @@
 ---
 title: Suneel Jethani
-role: Senior Lecturer, Digital and Social Media, UTS
+role: Senior Lecturer
 avatar_filename: avatar.png
-bio: Researcher and Educator in Science and Technology Studies with an interest
-  in technology’s impact on everyday life.
+bio: ""
 interests:
-  - Media Theory
-  - Space
-  - Time
-  - Embodied Technology
-  - Ethics
-  - Design
+  - Media theory
+  - space
+  - time
+  - embodied technology
+  - ethics
+  - design
 social: []
 organizations:
   - name: UTS
