@@ -1,11 +1,10 @@
 ---
 title: Sangeetha Kutty
-role: Lecturer- ICT, College of ICT, School of Engineering and Technology
+role: Lecturer (CQU)
 avatar_filename: avatar.jpg
-bio: Dr. Sangeetha Kutty is a Lecturer at the College of ICT, School of
-  Engineering and Technology in CQUniversity, specialising in data science.
+bio: ""
 interests:
-  - ata Science
+  - Data Science
   - AI/Machine Learning
   - Generative AI
   - Social Media Mining
