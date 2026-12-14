@@ -10,6 +10,9 @@ bio: I am a PhD researcher at the University of Technology Sydney, within the
   technology-supported approaches can help students manage distractions and
   develop independent self-regulation capabilities in digital learning
   environments.
+interests:
+  - Educational technology; human-computer interaction; digital learning
+    environments
 social: []
 superuser: false
 user_groups:
