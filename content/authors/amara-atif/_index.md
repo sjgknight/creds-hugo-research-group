@@ -7,9 +7,8 @@ bio: "Dr Amara Atif is a Senior Lecturer in the School of Computer Science
   Australia. "
 interests:
   - Educational Technology
-  - Design of Technology-Enhanced Learning Environments
-  - Human-Computer Interaction (HCI)
-  - Artificial Intelligence in Education (AIED)
+  - HCI
+  - AI in Education (AIED)
   - Learning Analytics
 social: []
 organizations:
