@@ -4,10 +4,10 @@ role: Senior Educational Practice Specialist
 avatar_filename: avatar.png
 bio: ""
 interests:
-  - GenAI in education
+  - AI in education
   - Learning analytics
   - International student experiences
-  - Assessment design and practices
+  - Assessment
 social: []
 organizations: []
 superuser: false
