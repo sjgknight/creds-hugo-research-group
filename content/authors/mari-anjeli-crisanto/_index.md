@@ -5,8 +5,8 @@ avatar_filename: avatar.jpg
 interests:
   - Feminist technoscience
   - learning ecosystems
-  - online and distance learning
-  - inclusive education
+  - online
+  - inclusion
 social: []
 superuser: false
 user_groups:
