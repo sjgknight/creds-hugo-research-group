@@ -1,7 +1,8 @@
 ---
 title: Marco Angelini
+role: UTS Outreach
 avatar_filename: avatar.jpg
-bio: Outreach Co-ordinator UTS, Women in Engineering and IT
+bio: ""
 interests:
   - Mathematics Education
   - Engineering education
