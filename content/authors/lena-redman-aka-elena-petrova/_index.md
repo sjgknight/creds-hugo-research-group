@@ -1,11 +1,10 @@
 ---
-title: Lena Redman (aka Elena Petrova)
+title: Lena Redman (Elena Petrova)
 role: Postdoctoral Fellow
 avatar_filename: avatar.jpg
-bio: Lena Redman is an educational researcher and designer of the I-Do-Care
-  learning model, bridging creativity, care, and interdisciplinary practice.
+bio: ""
 interests:
-  - multimodal learning
+  - Multimodal learning
   - interdisciplinary creativity
   - participatory innovation
   - relational care
