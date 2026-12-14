@@ -6,7 +6,7 @@ bio: ""
 interests:
   - AI in education
   - Learning analytics
-  - International student experiences
+  - International students
   - Assessment
 social: []
 organizations: []
