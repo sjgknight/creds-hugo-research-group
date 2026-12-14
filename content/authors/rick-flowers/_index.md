@@ -2,9 +2,11 @@
 title: Rick Flowers
 role: Senior Lecturer
 avatar_filename: avatar.jpeg
-bio: ince 2008 Rick Flowers has been Head of Adult Education and Postgraduate
-  Programs in the Faculty of Arts and Social Sciences at the University of
-  Technology Sydney (UTS).
+bio: ""
+interests:
+  - Sustainability education
+  - disinformation
+  - popular education
 social:
   - icon: twitter
     icon_pack: fab
@@ -14,7 +16,7 @@ organizations:
     url: https://profiles.uts.edu.au/Rick.Flowers
 superuser: false
 user_groups:
-  - Member
+  - Associate Member
 ---
 Since 2008 Rick Flowers has been Head of Adult Education and Postgraduate Programs in the Faculty of Arts and Social Sciences at the University of Technology Sydney (UTS). In this portfolio there are courses in popular education and social change, organisational and workplace learning, adult literacy and numeracy teaching, applied linguistics, TESOL, e-learning, Indigenous Studies, journalism, public relations, organisational communication, information and knowledge management, media arts production, creative writing and international studies.
 
