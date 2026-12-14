@@ -1,6 +1,10 @@
 ---
 title: Bronwyn Tregenza
-bio: Bronwyn is a research student in the Faculty of Arts and Social Sciences.
+role: PhD Student
+bio: ""
+interests:
+  - Critical and creative thinking
+  - digital pedagogies
 social:
   - icon: twitter
     icon_pack: fab
