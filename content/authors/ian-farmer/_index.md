@@ -2,7 +2,11 @@
 title: Ian Farmer
 role: Casual Academic
 avatar_filename: avatar.jpg
-bio: "Ian Farmer is a casual academic and research student. "
+bio: ""
+interests:
+  - Marketing
+  - business
+  - AI
 social: []
 organizations:
   - name: UTS
