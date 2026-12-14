@@ -2,11 +2,10 @@
 title: Spice (Xiaoxia) Wang
 role: Senior Educational Practice Specialist
 avatar_filename: avatar.png
-bio: Digital education and assessment, curriculum development, academic quality
-  assurance
+bio: ""
 interests:
-  - GenAI for learners and educators
-  - Learning analytics in educational practices
+  - GenAI in education
+  - Learning analytics
   - International student experiences
   - Assessment design and practices
 social: []
