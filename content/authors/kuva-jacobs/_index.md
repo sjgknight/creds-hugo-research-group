@@ -2,14 +2,11 @@
 title: Kuva Jacobs
 role: Co-founder, Emergent Learning
 avatar_filename: avatar.jpg
-bio: Dr. Kuva Jacobs is a highly experienced learning professional with a wealth
-  of expertise designing, developing and evaluating complex learning solutions
-  for a range of different industries.
+bio: ""
 interests:
   - Human-centred approaches to design learning
-  - Linking Learning to business outcomes
   - Learning myths
-  - Using AI effectively to enhance learning design
+  - AI in learning design
   - Organisational adaptability
 social: []
 organizations: []
