@@ -2,7 +2,12 @@
 title: Mais Fatayer
 role: Learner Experience Design Manager
 avatar_filename: avatar.jpg
-bio: Learner Experience Design Manager at Education Portfolio, UTS
+bio: ""
+interests:
+  - Educational technology
+  - learning design
+  - higher education
+  - open education
 social: []
 organizations:
   - name: UTS
